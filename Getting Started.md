@@ -3,9 +3,9 @@
 Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in
 your site, from the content in your Markdown files.
 
-<a href="https://github.com/NodeJunkie/nodejunkie.github.io/edit/master/README.md" class="btn btn-github">
+<a href="https://github.com/NodeJunkie/nodejunkie.github.io/wiki/Getting-Started/_edit" class="btn btn-github">
     <span class="icon"></span>
-    Edit Homepage on GitHub
+    Edit on GitHub
 </a>
 
 ## 📦 Installation
